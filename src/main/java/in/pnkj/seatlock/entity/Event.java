@@ -20,7 +20,11 @@ public class Event {
     private Long id;
 
     @ManyToOne(fetch = FetchType.LAZY)
+<<<<<<< HEAD
     @JoinColumn(name = "venue_id")
+=======
+    @JoinColumn(name = "venue_id", nullable = false)
+>>>>>>> 3021931 (lock is working)
     private Venue venue;
 
     @Column(nullable = false)

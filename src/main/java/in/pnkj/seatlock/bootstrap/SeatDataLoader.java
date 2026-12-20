@@ -55,7 +55,11 @@ public class SeatDataLoader implements CommandLineRunner {
                             .price(new BigDecimal("499.00"))
                             .status(SeatStatus.AVAILABLE)
                             .holdExpireAt(Instant.now().plusSeconds(900))
+<<<<<<< HEAD
                             .build());
+=======
+                            .build());  
+>>>>>>> 3021931 (lock is working)
                 }
             }
             seatRepository.saveAll(seats);
