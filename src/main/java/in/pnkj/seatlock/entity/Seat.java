@@ -19,11 +19,7 @@ import java.time.Instant;
 @Builder
 public class Seat {
     @Id
-<<<<<<< HEAD
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
-=======
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
->>>>>>> 3021931 (lock is working)
     private Long id;
 
     @ManyToOne(fetch = FetchType.LAZY)
@@ -51,11 +47,4 @@ public class Seat {
 
     @Column(nullable = false)
     private Instant holdExpireAt;
-<<<<<<< HEAD
-=======
-    
-    @Version
-    private int version;
-    
->>>>>>> 3021931 (lock is working)
 }
